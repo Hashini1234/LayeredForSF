@@ -1,0 +1,19 @@
+package org.example.sflayered.dao;
+
+
+import org.example.sflayered.entity.Guide;
+
+import java.sql.SQLException;
+import java.util.ArrayList;
+
+public interface CrudDAO<T> extends SuperDAO {
+    public ArrayList<Guide> getAll() throws SQLException, ClassNotFoundException;
+    public boolean save(T customerDTO) throws SQLException, ClassNotFoundException;
+    public boolean update(T customerDTO) throws SQLException, ClassNotFoundException;
+    public boolean exist(String id) throws SQLException, ClassNotFoundException;
+    public boolean delete(String id) throws SQLException, ClassNotFoundException;
+    public String generateNewId() throws SQLException, ClassNotFoundException;
+    public T search(String id) throws SQLException, ClassNotFoundException;
+
+
+}
